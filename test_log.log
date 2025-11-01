@@ -1,0 +1,45 @@
+2025-11-01 13:49:03,233 - INFO - ==== Test Session Started ====
+2025-11-01 13:49:04,612 - INFO - ============================================================
+2025-11-01 13:49:04,612 - INFO - Starting Meditation Mood Test
+2025-11-01 13:49:04,612 - INFO - ============================================================
+2025-11-01 13:49:04,612 - INFO - Navigating to homepage
+2025-11-01 13:49:05,957 - INFO - Clicking 'Sign In' link
+2025-11-01 13:49:06,051 - INFO - Navigating to Login page
+2025-11-01 13:49:06,126 - INFO - Logging in with provided credentials
+2025-11-01 13:49:06,275 - INFO - Successfully logged in and navigated to dashboard
+2025-11-01 13:49:06,275 - INFO - Starting Mood 1 test
+2025-11-01 13:49:07,778 - INFO - Mood 1 verified successfully
+2025-11-01 13:49:07,778 - INFO - Starting Mood 2 test
+2025-11-01 13:49:09,144 - INFO - Mood 2 verified successfully
+2025-11-01 13:49:09,144 - INFO - Starting Mood 3 test
+2025-11-01 13:49:10,517 - INFO - Mood 3 verified successfully
+2025-11-01 13:49:10,517 - INFO - Starting Mood 4 test
+2025-11-01 13:49:11,872 - INFO - Mood 4 verified successfully
+2025-11-01 13:49:11,873 - INFO - Starting Mood 5 test
+2025-11-01 13:49:12,231 - INFO - Mood 5 submitted successfully
+2025-11-01 13:49:13,231 - INFO - Mood 5 verified successfully
+2025-11-01 13:49:23,416 - ERROR - Mood 5 test failed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff769b0e8e5+80021]
+	GetHandleVerifier [0x0x7ff769b0e940+80112]
+	(No symbol) [0x0x7ff76989060f]
+	(No symbol) [0x0x7ff7698e8854]
+	(No symbol) [0x0x7ff7698e8b1c]
+	(No symbol) [0x0x7ff76993c927]
+	(No symbol) [0x0x7ff76991126f]
+	(No symbol) [0x0x7ff76993968a]
+	(No symbol) [0x0x7ff769911003]
+	(No symbol) [0x0x7ff7698d95d1]
+	(No symbol) [0x0x7ff7698da3f3]
+	GetHandleVerifier [0x0x7ff769dcdc7d+2960429]
+	GetHandleVerifier [0x0x7ff769dc7f3a+2936554]
+	GetHandleVerifier [0x0x7ff769de8977+3070247]
+	GetHandleVerifier [0x0x7ff769b283ce+185214]
+	GetHandleVerifier [0x0x7ff769b2fe1f+216527]
+	GetHandleVerifier [0x0x7ff769b17b24+117460]
+	GetHandleVerifier [0x0x7ff769b17cdf+117903]
+	GetHandleVerifier [0x0x7ff769afdbb8+11112]
+	BaseThreadInitThunk [0x0x7ff8b1f8e8d7+23]
+	RtlUserThreadStart [0x0x7ff8b3a0c53c+44]
+
+2025-11-01 13:49:23,657 - ERROR - Test test_mood[Today felt strangely peaceful \xe2\u20ac\u201d like everything aligned just right. The air was calm, thoughts were clear, and nothing felt rushed.-david@example.com-david123] FAILED

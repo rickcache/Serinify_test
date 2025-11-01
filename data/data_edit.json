@@ -1,0 +1,10 @@
+{
+    "users":[
+        {
+            "e_name": "David Kirk",
+            "e_address":  "9th Maroon Street, New Jersey",
+            "e_email":    "david@example.com",
+            "e_phone":      "1899311323"
+        }
+    ]
+}

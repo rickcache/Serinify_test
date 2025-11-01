@@ -1,0 +1,11 @@
+{
+    "users":[
+        {
+            "r_fullname": "David Kirk",
+            "r_address":  "9th Maroon Street, New Jersey",
+            "r_email":    "david@example.com",
+            "r_phone":      "1899311323",
+            "r_password":   "david123"
+        }
+    ]
+}
